@@ -57,17 +57,17 @@ llama-CPP/                                                                    # 
 
 ## 版本说明
 
-llama-CPP本身的版本说明，具体请参见《[版本说明书](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/release_notes.md)》（`br_bk26_930` 分支 docs/zh/release_notes.md）。
+llama-CPP本身的版本说明，具体请参见《[版本说明书](./docs/zh/release_notes.md)》（`br_bk26_930` 分支 docs/zh/release_notes.md）。
 
 ## 学习文档
 
 | 资源名称 | 资源简介 |
 | ------------ | ------------ |
-| 《[版本说明书](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/release_notes.md)》 | 提供llama-CPP每个发布版本的基础信息和特性更新信息。 |
-| 《[特性介绍](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/feature_introduction.md)》 | 提供llama-CPP优化说明。 |
-| 《[用户指南](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/user_guide.md)》 | 提供llama-CPP优化使用说明。 |
-| 《[技术报告](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/feature_introduction.md)》 | 提供优化补丁的精度与性能验证标准（见该文档「验收标准」章节）。 |
-| 《[文档目录](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/menu_llamacpp.md)》 | 提供中文文档目录与各篇文档的入口链接。 |
+| 《[版本说明书](./docs/zh/release_notes.md)》 | 提供llama-CPP每个发布版本的基础信息和特性更新信息。 |
+| 《[特性介绍](./docs/zh/feature_introduction.md)》 | 提供llama-CPP优化说明。 |
+| 《[用户指南](./docs/zh/user_guide.md)》 | 提供llama-CPP优化使用说明。 |
+| 《[技术报告](./docs/zh/feature_introduction.md)》 | 提供优化补丁的精度与性能验证标准（见该文档「验收标准」章节）。 |
+| 《[文档目录](./docs/zh/menu_llamacpp.md)》 | 提供中文文档目录与各篇文档的入口链接。 |
 | 《[官方llama.cpp文档](./docs/)》 | 上游社区的构建、API 与开发文档。 |
 
 ## 快速开始
