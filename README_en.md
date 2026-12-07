@@ -37,9 +37,9 @@ llama-CPP/                                                                    # 
 ├── tools/                                                                     # executables
 │   ├── server/                                                               # llama-server (with embedding fixes)
 │   ├── llama-bench/
-│   ├── llama-embedding/
 │   └── ...
 ├── examples/                                                                  # example programs
+│   └── embedding/                                                            # llama-embedding CLI (source lives here, not tools/)
 ├── tests/                                                                     # unit tests
 ├── docs/                                                                      # official llama.cpp documentation
 │   ├── build.md
@@ -68,7 +68,7 @@ For details about the llama-CPP version description, see [Release Notes](https:/
 | [User Guide](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/en/user_guide.md) | Provides llama-CPP optimization usage description. |
 | [Official llama.cpp docs](./docs/) | Upstream build, API and development documentation. |
 
-The Chinese technical report and detailed design document are also available under `opt/docs/zh/`.
+The Chinese technical report and detailed design document are also available on the `br_bk26_930` branch: [feature_introduction.md](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/feature_introduction.md) and [menu_llamacpp.md](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/menu_llamacpp.md).
 
 ## Quick Start
 

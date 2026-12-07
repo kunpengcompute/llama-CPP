@@ -37,9 +37,9 @@ llama-CPP/                                                                    # 
 ├── tools/                                                                     # 可执行工具
 │   ├── server/                                                               # llama-server（含 embedding 修复）
 │   ├── llama-bench/
-│   ├── llama-embedding/
 │   └── ...
 ├── examples/                                                                  # 示例程序
+│   └── embedding/                                                            # llama-embedding 命令行（源码在此，非 tools/）
 ├── tests/                                                                     # 单元测试
 ├── docs/                                                                      # 官方 llama.cpp 文档
 │   ├── build.md
@@ -66,8 +66,8 @@ llama-CPP本身的版本说明，具体请参见《[版本说明书](https://git
 | [版本说明书](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/zh/release_notes.md) | 提供llama-CPP每个发布版本的基础信息和特性更新信息。 |
 | [特性介绍](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/zh/feature_introduction.md) | 提供llama-CPP优化说明。 |
 | [用户指南](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/zh/user_guide.md) | 提供llama-CPP优化使用说明。 |
-| [技术报告](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/zh/技术报告.md) | 提供精度与性能验证数据。 |
-| [设计摘要](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/zh/设计摘要.md) | 提供各 kernel 的算法、接口与实现方案的摘要。 |
+| [技术报告](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/feature_introduction.md) | 提供精度与性能验证数据。 |
+| [设计摘要](https://gitcode.com/boostkit/llama-CPP/blob/br_bk26_930/docs/zh/menu_llamacpp.md) | 提供各 kernel 的算法、接口与实现方案的摘要。 |
 | [官方llama.cpp文档](./docs/) | 上游社区的构建、API 与开发文档。 |
 
 ## 快速开始
