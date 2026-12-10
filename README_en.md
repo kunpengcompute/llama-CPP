@@ -37,9 +37,9 @@ llama-CPP/                                                                    # 
 ├── tools/                                                                     # executables
 │   ├── server/                                                               # llama-server (with embedding fixes)
 │   ├── llama-bench/
-│   ├── llama-embedding/
 │   └── ...
 ├── examples/                                                                  # example programs
+│   └── embedding/                                                            # llama-embedding CLI (source lives here, not tools/)
 ├── tests/                                                                     # unit tests
 ├── docs/                                                                      # official llama.cpp documentation
 │   ├── build.md
@@ -57,18 +57,18 @@ llama-CPP/                                                                    # 
 
 ## Release Notes
 
-For details about the llama-CPP version description, see [Release Notes](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/en/release_notes.md) on the `opt` branch.
+For details about the llama-CPP version description, see [Release Notes](./docs/en/release_notes.md) on the `br_bk26_930` branch.
 
 ## Documents
 
 | Document Name | Description |
 | ------------ | ------------ |
-| [Release Notes](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/en/release_notes.md) | Provides basic information and feature updates of each llama-CPP version. |
-| [Feature Introduction](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/en/feature_introduction.md) | Provides llama-CPP optimization description. |
-| [User Guide](https://gitcode.com/wangyan575757/llama-CPP/blob/opt/docs/en/user_guide.md) | Provides llama-CPP optimization usage description. |
+| [Release Notes](./docs/en/release_notes.md) | Provides basic information and feature updates of each llama-CPP version. |
+| [Feature Introduction](./docs/en/feature_introduction.md) | Provides llama-CPP optimization description. |
+| [User Guide](./docs/en/user_guide.md) | Provides llama-CPP optimization usage description. |
 | [Official llama.cpp docs](./docs/) | Upstream build, API and development documentation. |
 
-The Chinese technical report and detailed design document are also available under `opt/docs/zh/`.
+The Chinese optimization documentation is also available on the `br_bk26_930` branch: [feature_introduction.md](./docs/zh/feature_introduction.md) (feature introduction, including the accuracy and performance acceptance criteria) and [menu_llamacpp.md](./docs/zh/menu_llamacpp.md) (document index).
 
 ## Quick Start
 
